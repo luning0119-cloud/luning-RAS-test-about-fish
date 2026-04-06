@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AquaSmart RAS - 鳜鱼养殖系统",
+  "description": "A comprehensive Recirculating Aquaculture System (RAS) monitoring and management dashboard designed specifically for Mandarin Fish (Siniperca chuatsi) farming. Features real-time water quality simulation, an AI expert advisor using Gemini 2.5, and system schematics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
